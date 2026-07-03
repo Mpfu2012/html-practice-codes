@@ -1,0 +1,112 @@
+html<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fluid Unit Conversion</title>
+    <!-- jQuery Mobile CSS and Libraries -->
+    <link rel="stylesheet" href="https://jquery.com" />
+    <script src="https://jquery.com"></script>
+    <script src="https://jquery.com"></script>
+
+    <!-- Custom CSS to match the image exactly -->
+    <style>
+        /* Exact blue color for the active Information tab */
+        .ui-navbar .ui-btn-active {
+            background-color: #3182bd !important;
+            color: #ffffff !important;
+            text-shadow: none !important;
+            border-color: #2b72a7 !important;
+        }
+        
+        /* Light background for the inactive Interface tab */
+        .ui-navbar .ui-btn:not(.ui-btn-active) {
+            background-color: #f6f6f6 !important;
+            color: #333333 !important;
+            text-shadow: none !important;
+        }
+
+        /* Typography matching the mockup */
+        .main-heading {
+            font-family: Arial, sans-serif;
+            color: #1a365d;
+            font-size: 2.4em;
+            font-weight: bold;
+            line-height: 1.1;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+
+        .content-text {
+            font-family: Arial, sans-serif;
+            color: #555555;
+            font-size: 1.15em;
+            line-height: 1.4;
+        }
+
+        .custom-list {
+            padding-left: 25px;
+            margin-top: 10px;
+            margin-bottom: 20px;
+        }
+
+        .custom-list li {
+            margin-bottom: 8px;
+            color: #555555;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+
+<!-- INFORMATION PAGE -->
+<div data-role="page" id="information-page" style="background: #ffffff;">
+    
+    <!-- Header with Tabbed Navbar -->
+    <div data-role="header" data-theme="a">
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#information-page" class="ui-btn-active ui-state-persist">Information</a></li>
+                <li><a href="#interface-page">Interface</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content Box -->
+    <div role="main" class="ui-content" style="background: #ffffff; padding: 20px;">
+        <!-- Large Split Heading -->
+        <h1 class="main-heading">Fluid unit<br>conversion</h1>
+        
+        <p class="content-text">There are two primary units for measuring volume of fluid.</p>
+        
+        <!-- Bulleted List -->
+        <ul class="custom-list">
+            <li>Imperial system uses units such as gallon.</li>
+            <li>Metric system uses units such as liters.</li>
+        </ul>
+        
+        <p class="content-text" style="margin-top: 25px;">
+            This app allows you to convert from gallons to litres using the formula:<br>
+            litre = gallon/3.789.
+        </p>
+    </div>
+</div>
+
+<!-- INTERFACE PAGE PLACEHOLDER -->
+<div data-role="page" id="interface-page" style="background: #ffffff;">
+    <div data-role="header" data-theme="a">
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#information-page">Information</a></li>
+                <li><a href="#interface-page" class="ui-btn-active ui-state-persist">Interface</a></li>
+            </ul>
+        </div>
+    </div>
+    <div role="main" class="ui-content" style="background: #ffffff; padding: 20px;">
+        <h2>Interface Screen</h2>
+        <p>This screen would display the input fields from Question 3.</p>
+    </div>
+</div>
+
+</body>
+</html>

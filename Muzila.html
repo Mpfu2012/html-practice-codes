@@ -1,0 +1,66 @@
+html<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fluid Unit Conversion</title>
+    <!-- jQuery Mobile CSS and JavaScript Libraries -->
+    <link rel="stylesheet" href="https://jquery.com" />
+    <script src="https://jquery.com"></script>
+    <script src="https://jquery.com"></script>
+</head>
+<body>
+
+<!-- INFORMATION PAGE -->
+<div data-role="page" id="information-page">
+    
+    <!-- Tabbed Navbar Header -->
+    <div data-role="header">
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#information-page" class="ui-btn-active ui-state-persist">Information</a></li>
+                <li><a href="#interface-page">Interface</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div role="main" class="ui-content">
+        <h1 style="font-size: 2.2em; font-weight: bold; margin-bottom: 20px;">
+            Fluid unit<br>conversion
+        </h1>
+        
+        <p style="color: #555; font-size: 1.1em;">
+            There are two primary units for measuring volume of fluid.
+        </p>
+        
+        <ul style="padding-left: 20px; line-height: 1.6; color: #555;">
+            <li>Imperial system uses units such as gallon.</li>
+            <li>Metric system uses units such as liters.</li>
+        </ul>
+        
+        <p style="margin-top: 25px; color: #555; font-size: 1.1em;">
+            This app allows you to convert from gallons to litres using the formula:<br>
+            <strong>litre = gallon/3.789.</strong>
+        </p>
+    </div>
+</div>
+
+<!-- INTERFACE PAGE (Linked placeholder page for navigation) -->
+<div data-role="page" id="interface-page">
+    <div data-role="header">
+        <div data-role="navbar">
+            <ul>
+                <li><a href="#information-page">Information</a></li>
+                <li><a href="#interface-page" class="ui-btn-active ui-state-persist">Interface</a></li>
+            </ul>
+        </div>
+    </div>
+    <div role="main" class="ui-content">
+        <h2>Interface Screen</h2>
+        <p>This is where the conversion interface from Question 3 would be displayed.</p>
+    </div>
+</div>
+
+</body>
+</html>

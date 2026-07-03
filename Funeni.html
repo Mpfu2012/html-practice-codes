@@ -1,0 +1,108 @@
+html<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fluid Converter</title>
+    
+    <!-- FIXED: Correct jQuery Mobile CSS and JavaScript Libraries -->
+    <link rel="stylesheet" href="https://jquery.com" />
+    <script src="https://jquery.com"></script>
+    <script src="https://jquery.com"></script>
+
+    <!-- Custom CSS to replicate the exact image frame border and layout -->
+    <style>
+        .app-window {
+            max-width: 500px;
+            margin: 30px auto;
+            border: 4px solid #7cb5ec; /* Light blue external container outline */
+            border-radius: 4px;
+            background-color: #ffffff;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+            overflow: hidden;
+        }
+        
+        /* Forces standard headers/footers to match the dark color in the mockup */
+        .ui-header, .ui-footer {
+            background-color: #1a1a1a !important;
+            color: #ffffff !important;
+            text-shadow: none !important;
+            border: none !important;
+            padding: 5px 0;
+        }
+
+        .ui-header .ui-title, .ui-footer .ui-title {
+            font-family: Arial, sans-serif;
+            font-size: 1.3em !important;
+            font-weight: bold !important;
+            margin: 5px 10px !important;
+            text-align: left !important;
+            padding-left: 15px;
+        }
+        
+        .ui-footer .ui-title {
+            font-size: 1.05em !important;
+        }
+
+        .ui-content {
+            background-color: #f9f9f9 !important;
+            padding: 20px 25px !important;
+        }
+
+        /* Styling for the field inner label */
+        label {
+            font-family: Arial, sans-serif;
+            color: #666666 !important;
+            font-size: 1.15em !important;
+            margin-bottom: 8px !important;
+            display: block;
+        }
+
+        /* Centers and formats the display action button */
+        #btn-display {
+            background-color: #ffffff !important;
+            color: #333333 !important;
+            font-weight: bold !important;
+            font-family: Arial, sans-serif;
+            border: 1px solid #ccc !important;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1) !important;
+            margin-top: 25px !important;
+            padding: 12px !important;
+            font-size: 1.2em !important;
+        }
+    </style>
+</head>
+<body>
+
+<div data-role="page" id="page-converter" style="background: #ffffff;">
+    
+    <!-- Outer Application Frame Box -->
+    <div class="app-window">
+        
+        <!-- Header Area -->
+        <div data-role="header">
+            <h1 class="ui-title">Converting fluid measurements</h1>
+        </div>
+
+        <!-- Main Content Area -->
+        <div role="main" class="ui-content">
+            <div class="ui-field-contain" style="border-bottom: none !important; margin: 0; padding: 0;">
+                <label for="quantity">Enter the quantity in gallons:</label>
+                <input type="number" name="quantity" id="quantity" placeholder="gallons" min="0">
+            </div>
+            
+            <!-- Action Button -->
+            <button id="btn-display" class="ui-btn ui-corner-all">Display</button>
+        </div>
+
+        <!-- Footer Area -->
+        <div data-role="footer">
+            <h1 class="ui-title">Fluid quantity converter</h1>
+        </div>
+        
+    </div>
+
+</div>
+
+</body>
+</html>

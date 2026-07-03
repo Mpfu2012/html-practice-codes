@@ -1,0 +1,132 @@
+html<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fluid Unit Conversion</title>
+    <!-- jQuery Mobile CSS and Libraries -->
+    <link rel="stylesheet" href="https://jquery.com" />
+    <script src="https://jquery.com"></script>
+    <script src="https://jquery.com"></script>
+
+    <style>
+        /* Creates the framed block container with the blue outline */
+        .app-container {
+            max-width: 500px;
+            margin: 20px auto;
+            border: 4px solid #7cb5ec;
+            background-color: #ffffff;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Forces tabs onto the same line inside the block header */
+        .tab-header {
+            display: flex;
+            width: 100%;
+            border-bottom: 2px solid #7cb5ec;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .tab-item {
+            flex: 1;
+            text-align: center;
+        }
+
+        /* Active "Information" Tab Styling (Blue background, white text) */
+        .tab-item a.active {
+            display: block;
+            padding: 12px 0;
+            background-color: #3182bd !important;
+            color: #ffffff !important;
+            text-decoration: none;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Inactive "Interface" Tab Styling (Light gray background) */
+        .tab-item a.inactive {
+            display: block;
+            padding: 12px 0;
+            background-color: #f0f0f0 !important;
+            color: #333333 !important;
+            text-decoration: none;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Inner Content Styling */
+        .inner-content {
+            padding: 25px;
+            background-color: #ffffff;
+        }
+
+        .main-heading {
+            font-family: Arial, sans-serif;
+            color: #1a365d;
+            font-size: 2.5em;
+            font-weight: bold;
+            line-height: 1.1;
+            margin: 0 0 20px 0;
+        }
+
+        .content-text {
+            font-family: Arial, sans-serif;
+            color: #444444;
+            font-size: 1.15em;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .custom-list {
+            padding-left: 20px;
+            margin: 15px 0;
+        }
+
+        .custom-list li {
+            margin-bottom: 10px;
+            color: #444444;
+            font-size: 1.15em;
+        }
+    </style>
+</head>
+<body>
+
+<div data-role="page" id="information-page" style="background: #ffffff;">
+    <div role="main" class="ui-content" style="padding: 0;">
+        
+        <!-- The Block Container -->
+        <div class="app-container">
+            
+            <!-- Same-line Tab Bar inside the block -->
+            <ul class="tab-header">
+                <li class="tab-item"><a href="#information-page" class="active">Information</a></li>
+                <li class="tab-item"><a href="#interface-page" class="inactive">Interface</a></li>
+            </ul>
+
+            <!-- Text Content Area -->
+            <div class="inner-content">
+                <h1 class="main-heading">Fluid unit<br>conversion</h1>
+                
+                <p class="content-text">There are two primary units for measuring volume of fluid.</p>
+                
+                <ul class="custom-list">
+                    <li>Imperial system uses units such as gallon.</li>
+                    <li>Metric system uses units such as liters.</li>
+                </ul>
+                
+                <p class="content-text" style="margin-top: 25px;">
+                    This app allows you to convert from gallons to litres using the formula:<br>
+                    <strong>litre = gallon/3.789.</strong>
+                </p>
+            </div>
+
+        </div>
+        <!-- End Block Container -->
+
+    </div>
+</div>
+
+</body>
+</html>

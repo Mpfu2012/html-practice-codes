@@ -1,0 +1,807 @@
+html<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Operating Systems and Devices Table</title>
+    <style>
+        /* Replicating the classic table layout and spacing from the image */
+        table {
+            border-collapse: separate;
+            border-spacing: 3px;
+            border: 1px solid #000000;
+            font-family: "Times New Roman", Times, serif;
+            font-size: 16px;
+            width: 100%;
+            max-width: 800px;
+        }
+        
+        td {
+            border: 1px solid #000000;
+            padding: 4px 6px;
+            text-align: left; 
+            vertical-align: top; html
+            width: 20%;
+            height: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <!-- Row 1 -->
+        <tr>
+            <td>Apple iOS</td>
+            <td>iPad</td>
+            <td>iPhone</td>
+            <td>iPod touch</td>
+            <td></td>
+        </tr>
+        
+        <!-- Row 2 -->
+        <tr>
+            <td>Google Android</td>
+            <td>Nexus 7</td>
+            <td>Samsung Galaxy<br>Notes 8</td>
+            <td>Samsung Galaxy<br>Notes 4</td>
+            <td>HP<br>Slate 7</td>
+        </tr>
+        
+        <!-- Row 3 -->
+        <tr>
+            <td>Blackberry OS</td>
+            <td>Blackberry<br>Z10</td>
+            <td>Blackberry Q10</td>
+            <td></td>
+            <td></td>
+        </tr>
+        
+        <!-- Row 4 -->
+        <tr>
+            <td>Microsoft Windows Phone<br>OS/RT</td>
+            <td>Nokia</td>
+            <td>Samsung ATIV</td>
+            <td>Surface</td>
+            <td></td>
+        </tr>
+    </table>
+
+</body>
+</html>
+QUESTION 2 
+
+<! DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>First HTML5 document</title>
+
+</head>
+
+<body>
+
+<h1>First HTML5 document</h1>
+
+<h2>Available on the web</h2>
+
+<p>
+
+I am reading this book to learn how to develop websites
+
+that can be accessed from any device and can serve as
+
+cross-platform apps.
+
+</p>
+
+<p>
+
+The devices I will test will be running the following
+
+operating systems:
+
+</p>
+
+<ul>
+
+    <li>Apple iOS</li>
+
+    <li>Google Android</li>
+
+    <li>Blackberry OS</li>
+
+    <li>Microsoft Windows Phone OS</li>
+
+</ul>
+
+</body>
+
+</html>
+
+
+
+
+QUESTION 3 
+
+html<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fluid Converter</title>
+    
+    <!-- Official jQuery Mobile Core Libraries -->
+    <link rel="stylesheet" href="https://jquery.com" />
+    <script src="https://jquery.com"></script>
+    <script src="https://jquery.com"></script>
+
+    <!-- Custom CSS Overrides to Replicate the Image Exactly -->
+    <style>
+        /* Exact blue-framed outer window with subtle inset shadows */
+        .exact-mockup-window {
+            max-width: 580px;
+            margin: 40px auto;
+            border: 4px solid #5b9bd5;
+            border-radius: 4px;
+            background-color: #ffffff;
+            box-shadow: 0px 2px 10px rgba(0,0,0,0.25);
+            padding: 8px; /* Inner spacing around the dark window content */
+        }
+        
+        .inner-frame {
+            border: 2px solid #888888;
+            border-radius: 2px;
+            overflow: hidden;
+        }
+
+        /* Exact dark charcoal gradient bars matching the graphic header and footer */
+        .ui-header, .ui-footer {
+            background: linear-gradient(to bottom, #2d2d2d 0%, #1a1a1a 100%) !important;
+            color: #ffffff !important;
+            text-shadow: none !important;
+            border: none !important;
+            border-bottom: 2px solid #000000 !important;
+            padding: 10px 16px !important;
+        }
+        
+        .ui-footer {
+            border-bottom: none !important;
+            border-top: 2px solid #000000 !important;
+        }
+
+        /* Perfect left alignment for text inside the black headers/footers */
+        .ui-header .ui-title, .ui-footer .ui-title {
+            font-family: 'Helvetica Neue', Arial, sans-serif !important;
+            font-weight: bold !important;
+            text-align: left !important;
+            margin: 0 !important;
+            padding: 0 !important; 
+        }
+        
+        .ui-header .ui-title {
+            font-size: 1.5em !important;
+            letter-spacing: 0.5px;
+        }
+        
+        .ui-footer .ui-title {
+            font-size: 1.1em !important;
+            letter-spacing: 0.3px;
+        }
+
+        /* Main container matching the light-grey gradient background */
+        .ui-content {
+            background: linear-gradient(to bottom, #ffffff 0%, #eaeaea 100%) !important;
+            padding: 25px 30px !important;
+        }
+
+        /* Input field instructions text label */
+        label[for="quantity"] {
+            font-family: Arial, sans-serif !important;
+            color: #555555 !important;
+            font-size: 1.25em !important;
+            font-weight: normal !important;
+            margin-bottom: 12px !important;
+            display: block;
+        }
+
+        /* Input box wrapper */
+        .ui-input-text {
+            background-color: #ffffff !important;
+            border: 1px solid #b5b5b5 !important;
+            box-shadow: inset 0 1px 4px rgba(0,0,0,0.15) !important;
+            border-radius: 4px !important;
+            padding: 4px 8px !important;
+        }
+
+        /* Placeholder text color mimicking the faded red/grey style */
+        input::-webkit-input-placeholder {
+            color: #bfa3a3 !important;
+            font-size: 1.1em;
+        }
+
+        /* Pill-shaped gloss action button */
+        #btn-display {
+            background: linear-gradient(to bottom, #ffffff 0%, #f1f1f1 50%, #e1e1e1 100%) !important;
+            color: #333333 !important;
+            font-weight: bold !important;
+            font-family: Arial, sans-serif !important;
+            font-size: 1.3em !important;
+            border: 1px solid #bcbcbc !important;
+            border-radius: 24px !important; /* Perfect oval outline pill-shape */
+            box-shadow: 0 2px 5px rgba(0,0,0,0.15) !important;
+            text-shadow: 0 1px 0 #ffffff !important;
+            margin: 35px auto 10px auto !important;
+            padding: 12px 0 !important; 
+            width: 100%;
+            display: block;
+        }
+        
+        #btn-display:active {
+            background: #e2e2e2 !important;
+        }
+    </style>
+</head>
+<body>
+
+<div data-role="page" id="page-converter" style="background: #ffffff;">
+    
+    <!-- Outer Blueprint Window Box Frame -->
+    <div class="exact-mockup-window">
+        <div class="inner-frame">
+            
+            <!-- Header Banner Area -->
+            <div data-role="header">
+                <h1 class="ui-title">Converting fluid measurements</h1>
+            </div>
+
+            <!-- Content Area Box Container -->
+            <div role="main" class="ui-content">
+                <div class="ui-field-contain" style="border: none !important; margin: 0; padding: 0;">
+                    <label for="quantity">Enter the quantity in gallons:</label>
+                    <input type="number" name="quantity" id="quantity" placeholder="gallons">
+                </div>
+                
+                <!-- White Pill-Shaped Display Execution Button -->
+                <button id="btn-display" class="ui-btn">Display</button>
+            </div>
+
+            <!-- Footer Banner Area -->
+            <div data-role="footer">
+                <h1 class="ui-title">Fluid quantity converter</h1>
+            </div>
+            
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+QUESTION 4 
+
+html<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fluid Unit Conversion</title>
+    <!-- jQuery Mobile CSS and Libraries -->
+    <link rel="stylesheet" href="https://jquery.com" />
+    <script src="https://jquery.com"></script>
+    <script src="https://jquery.com"></script>
+
+    <style>
+        /* Creates the framed block container with the blue outline */
+        .app-container {
+            max-width: 500px;
+            margin: 20px auto;
+            border: 4px solid #7cb5ec;
+            background-color: #ffffff;
+            box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Forces tabs onto the same line inside the block header */
+        .tab-header {
+            display: flex; 
+            width: 100%;
+            border-bottom: 2px solid #7cb5ec;
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+
+        .tab-item {
+            flex: 1;
+            text-align: center;
+        }
+
+        /* Active "Information" Tab Styling (Blue background, white text) */
+        .tab-item a.active {
+            display: block;
+            padding: 12px 0;
+            background-color: #3182bd !important;
+            color: #ffffff !important;
+            text-decoration: none;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Inactive "Interface" Tab Styling (Light gray background) */
+        .tab-item a.inactive {
+            display: block;
+            padding: 12px 0;
+            background-color: #f0f0f0 !important; 
+            color: #333333 !important;
+            text-decoration: none;
+            font-weight: bold;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Inner Content Styling */
+        .inner-content {
+            padding: 25px;
+            background-color: #ffffff;
+        }
+
+        .main-heading {
+            font-family: Arial, sans-serif;
+            color: #1a365d;
+            font-size: 2.5em;
+            font-weight: bold;
+            line-height: 1.1;
+            margin: 0 0 20px 0;
+        }
+
+        .content-text {
+            font-family: Arial, sans-serif;
+            color: #444444;
+            font-size: 1.15em;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        custom-list {
+            padding-left: 20px;
+            margin: 15px 0;
+        }
+
+        .custom-list li {
+            margin-bottom: 10px;
+            color: #444444;
+            font-size: 1.15em;
+        }
+    </style>
+</head>
+<body>
+
+<div data-role="page" id="information-page" style="background: #ffffff;">
+    <div role="main" class="ui-content" style="padding: 0;">
+        
+        <!-- The Block Container -->
+        <div class="app-container">
+            
+            <!-- Same-line Tab Bar inside the block -->
+            <ul class="tab-header">
+                <li class="tab-item"><a href="#information-page" class="active">Information</a></li>
+                <li class="tab-item"><a href="#interface-page" class="inactive">Interface</a></li>
+            </ul>
+
+            <!-- Text Content Area -->
+            <div class="inner-content">
+                <h1 class="main-heading">Fluid unit<br>conversion</h1>
+                
+                <p class="content-text">There are two primary units for measuring volume of fluid.</p>
+                
+                <ul class="custom-list">
+                    <li>Imperial system uses units such as gallon.</li>
+                    <li>Metric system uses units such as liters.</li>
+                </ul>
+                
+                <p class="content-text" style="margin-top: 25px;">
+                    This app allows you to convert from gallons to litres using the formula:<br>
+                    <strong>litre = gallon/3.789.</strong>
+                </p>
+            </div>
+
+        </div>
+        <!-- End Block Container -->
+
+    </div>
+</div>
+
+</body>
+</html>
+
+
+
+QUESTION 5 
+
+html<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fluid Converter Comparison</title>
+    
+    <!-- jQuery Mobile CSS and JavaScript Libraries -->
+    <link rel="stylesheet" href="https://jquery.com" />
+    <script src="https://jquery.com"></script>
+    <script src="https://jquery.com"></script>
+
+    <style>
+        /* Container to lay out both device frames side-by-side */
+        .comparison-wrapper {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            background-color: #ffffff;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Replicating the outer blue/gray device screen frame */
+        .device-frame {
+            width: 360px;
+            border: 2px solid #557799;
+            background-color: #f0f4f8;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Top black iOS Status Bar */
+        .status-bar {
+            background-color: #000000;
+            color: #ffffff;
+            font-size: 0.75em;
+            font-weight: bold;
+            padding: 3px 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Classic Blue Gradient Navigation Header Bar */
+        .nav-bar {
+            background: linear-gradient(to bottom, #7a96be 0%, #536f96 100%);
+            color: #ffffff;
+            text-align: center;
+            font-weight: bold;
+            font-size: 0.95em;
+            padding: 8px 0;
+            text-shadow: 0 -1px 0 rgba(0,0,0,0.5); 
+            border-bottom: 1px solid #2e3e55;
+        }
+
+        /* Browser URL / Address Bar container */
+        .browser-address-bar {
+            background: linear-gradient(to bottom, #b4c4d5 0%, #8ca1ba 100%);
+            padding: 5px;
+            display: flex;
+            gap: 5px;
+            border-bottom: 1px solid #6b829e;
+        }
+
+        .url-input {
+            flex: 2;
+            background-color: #ffffff;
+            border: 1px solid #758ca6;
+            border-radius: 12px;
+            font-size: 0.8em;
+            color: #555555;
+            padding: 4px 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .search-input-box {
+            flex: 1;
+            background-color: #ffffff; 
+            border: 1px solid #758ca6;
+            border-radius: 12px;
+            font-size: 0.8em;
+            color: #999999;
+            padding: 4px 10px;
+        }
+
+        /* App Body Content Container Area */
+        .app-body {
+            padding: 12px;
+            background-color: #cbd3dd;
+            flex-grow: 1;
+        }
+
+        /* Stylized Empty Main Numeric Input Box */
+        .mock-input {
+            background-color: #ffffff;
+            border: 1px solid #9aa7b6;
+            border-radius: 6px;
+            height: 32px;
+            margin-bottom: 12px;
+            box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        /* Target Conversion Unit Large Label Block */
+        .unit-label {
+            font-size: 1.8em;
+            color: #222222; 
+            margin: 10px 0;
+            padding-left: 5px;
+        }
+
+        /* Conversion Directive Instruction Text */
+        .convert-text {
+            font-size: 0.9em;
+            color: #555555;
+            margin-bottom: 8px;
+            padding-left: 5px;
+        }
+
+        /* Stacked Option Table Rows to mimic the radio list element layout */
+        .options-list {
+            background-color: #ffffff;
+            border: 1px solid #ababab;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        .option-row {
+            display: flex;
+            align-items: center;
+            padding: 12px 15px;
+            border-bottom: 1px solid #e0e0e0;
+            font-size: 1.2em;
+            font-weight: bold; 
+            color: #000000;
+        }
+
+        .option-row:last-child {
+            border-bottom: none;
+        }
+
+        /* Custom Custom Blue Dot active selection indicator mimicking the mockup image */
+        .radio-dot {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background-color: #2471a3;
+            margin-right: 15px;
+            display: inline-block;
+        }
+
+        .radio-spacer {
+            width: 14px;
+            margin-right: 15px;
+            display: inline-block;
+        }
+
+        /* Pill-shaped White bottom Execution Button */
+        .action-convert-btn {
+            background: linear-gradient(to bottom, #ffffff 0%, #f2f2f2 100%);
+            border: 1px solid #999999;
+            border-radius: 20px; 
+            text-align: center;
+            font-weight: bold;
+            color: #000000;
+            padding: 10px 0;
+            font-size: 1.1em;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.15);
+            width: 100%;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+
+<!-- jQuery Mobile Main View Page Wrapper -->
+<div data-role="page" id="comparison-page" style="background: #ffffff;">
+    <div role="main" class="ui-content" style="padding: 0;">
+        
+        <div class="comparison-wrapper">
+
+            <!-- LEFT SCREEN FRAME (Gallons Input -> Litres Target Selected) -->
+            <div class="device-frame">
+                <!-- Status Top -->
+                <div class="status-bar">
+                    <span>iPod 📱</span>
+                    <span>3:46 PM</span>
+                    <span>🔋</span>
+                </div>
+                <!-- Header Title Bar -->
+                <div class="nav-bar">Temperature Converter</div>
+                <!-- Mini URL Frame Area -->
+                <div class="browser-address-bar">
+                    <div class="url-input">
+                        <span>cs.smu.ca/~mobileappb</span>
+                        <span style="color:#758ca6;">🔄</span>
+                    </div>
+                    <div class="search-input-box">Search</div>
+                </div>
+                <!-- Actual Display Elements inside Content Box Container -->
+                <div class="app-body">
+                    <div class="mock-input"></div>
+                    <div class="unit-label">gallons</div>
+                    <div class="convert-text">Convert to:</div>
+                    
+                    <div class="options-list">
+                        <div class="option-row"><span class="radio-spacer"></span>Gallons</div>
+                        <div class="option-row"><span class="radio-dot"></span>Litres</div>
+                    </div>
+                    
+                    <div class="action-convert-btn">Convert</div>
+                </div>
+            </div>
+
+            <!-- RIGHT SCREEN FRAME (Litres Input -> Gallons Target Selected) -->
+            <div class="device-frame">
+                <!-- Status Top -->
+                <div class="status-bar">
+                    <span>iPod 📱</span>
+                    <span>3:46 PM</span>
+                    <span>🔋</span>
+                </div>
+                <!-- Header Title Bar -->
+                <div class="nav-bar">Temperature Converter</div>
+                <!-- Mini URL Frame Area -->
+                <div class="browser-address-bar">
+                    <div class="url-input">
+                        <span>cs.smu.ca/~mobileappb</span>
+                        <span style="color:#758ca6;">🔄</span>
+                    </div>
+                    <div class="search-input-box">Search</div>
+                </div>
+                <!-- Actual Display Elements inside Content Box Container -->
+                <div class="app-body">
+                    <div class="mock-input"></div>
+                    <div class="unit-label">litres</div>
+                    <div class="convert-text">Convert to:</div>
+                    
+                    <div class="options-list">
+                        <div class="option-row"><span class="radio-dot"></span>Gallons</div>
+                        <div class="option-row"><span class="radio-spacer"></span>Litres</div>
+                    </div>
+                    
+                    <div class="action-convert-btn">Convert</div>
+                </div>
+            </div>
+
+        </div> <!-- End Comparison Wrapper -->
+
+    </div>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+QUESTION 6 
+
+html
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Question 6 Cylinder Canvas</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f7f7f7;
+            margin: 0;
+        }
+        canvas {
+            background-color: #ffffff;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. The HTML Canvas Element -->
+    <canvas id="cylinderCanvas" width="500" height="400"></canvas>
+
+    <!-- 2. The JavaScript Drawing Script -->
+    <script>
+        const canvas = document.getElementById('cylinderCanvas');
+        const ctx = canvas.getContext('2d');
+
+        // Dimensions configuration to match image proportions
+        const centerX = 250;
+        const topY = 150;
+        const bottomY = 320;
+        const radiusX = 180; // Total width of the ellipses
+        const radiusY = 35;  // Total height (squish factor) of the ellipses
+
+        // --- STEP 1: DRAW BOTTOM RIM PATTERN ---
+        ctx.strokeStyle = '#999999';
+        ctx.lineWidth = 3;
+        ctx.setLineDash([2, 3]); // Creates the sketch/textured dashed look
+        ctx.beginPath();
+        ctx.ellipse(centerX, bottomY + 5, radiusX + 2, radiusY + 4, 0, 0, 2 * Math.PI);
+        ctx.stroke();
+
+        // --- STEP 2: DRAW PURPLE BOTTOM BASE ---
+        ctx.setLineDash([]); // Reset to solid lines
+        ctx.fillStyle = '#7a66a3'; // Purple fill color
+        ctx.strokeStyle = '#ffffff'; // White inner border ring
+        ctx.lineWidth = 5;
+        ctx.beginPath();
+        ctx.ellipse(centerX, bottomY, radiusX, radiusY, 0, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.stroke();
+
+        // --- STEP 3: DRAW VERTICAL SIDE LINES ---
+        ctx.strokeStyle = '#000000';
+        ctx.lineWidth = 3;
+        
+        // Left side vertical boundary wall
+        ctx.beginPath();
+        ctx.moveTo(centerX - radiusX, topY);
+        ctx.lineTo(centerX - radiusX, bottomY);
+        ctx.stroke();
+
+        // Right side vertical boundary wall
+        ctx.beginPath();
+        ctx.moveTo(centerX + radiusX, topY);
+        ctx.lineTo(centerX + radiusX, bottomY);
+        ctx.stroke();
+
+        // --- STEP 4: DRAW TOP RIM PATTERN ---
+        ctx.strokeStyle = '#999999';
+        ctx.lineWidth = 3;
+        ctx.setLineDash([2, 3]); // Creates the sketch/textured dashed look
+        ctx.beginPath();
+        ctx.ellipse(centerX, topY + 5, radiusX + 2, radiusY + 4, 0, 0, 2 * Math.PI);
+        ctx.stroke();
+
+        // --- STEP 5: DRAW GREEN TOP LID ---
+        ctx.setLineDash([]); // Reset to solid lines
+        ctx.fillStyle = '#91ba59'; // Green fill color
+        ctx.strokeStyle = '#ffffff'; // White inner border ring
+        ctx.lineWidth = 5;
+        ctx.beginPath();
+        ctx.ellipse(centerX, topY, radiusX, radiusY, 0, 0, 2 * Math.PI);
+        ctx.fill();
+        ctx.stroke();
+
+    </script>
+
+</body>
+</html>
+

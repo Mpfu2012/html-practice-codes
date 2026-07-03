@@ -1,0 +1,38 @@
+html<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fluid Converter</title>
+    <!-- jQuery Mobile CSS and JavaScript Libraries -->
+    <link rel="stylesheet" href="https://jquery.com" />
+    <script src="https://jquery.com"></script>
+    <script src="https://jquery.com"></script>
+</head>
+<body>
+
+<div data-role="page" id="page-converter">
+    <!-- Header Area -->
+    <div data-role="header" data-theme="b">
+        <h1>Converting fluid measurements</h1>
+    </div>
+
+    <!-- Main Content Area -->
+    <div role="main" class="ui-content">
+        <div class="ui-field-contain">
+            <label for="quantity">Enter the quantity in gallons:</label>
+            <input type="number" name="quantity" id="quantity" placeholder="gallons" min="0">
+        </div>
+        
+        <!-- Action Button -->
+        <button id="btn-display" class="ui-btn ui-corner-all">Display</button>
+    </div>
+
+    <!-- Footer Area -->
+    <div data-role="footer" data-theme="b">
+        <h4>Fluid quantity converter</h4>
+    </div>
+</div>
+
+</body>
+</html>
